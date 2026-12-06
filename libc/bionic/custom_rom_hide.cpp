@@ -1183,6 +1183,12 @@ static const PropOverride kSpoofedValueProps[] = {
     {"ro.boot.verifiedbootstate", "green"},
     {"ro.boot.vbmeta.device_state", "locked"},
     {"ro.boot.warranty_bit", "0"},
+    {"ro.warranty_bit", "0"},
+    {"ro.boot.wb.snapQB", "OFFICIAL"},
+    {"ro.boot.ulcnt", "0"},
+    {"persist.sys.usb.config", "mtp"},
+    {"sys.usb.config", "mtp"},
+    {"sys.usb.state", "mtp"},
     {nullptr, nullptr}
 };
 
